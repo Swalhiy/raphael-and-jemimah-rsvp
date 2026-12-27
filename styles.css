@@ -677,10 +677,46 @@ a {
 }
 
 .gift-copy {
-  margin: 0 0 1.6rem;
+  margin: 0 0 1.25rem;
   font-size: 0.93rem;
   color: var(--ink-muted);
   max-width: 340px;
+}
+
+.gift-email-box {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  margin-bottom: 1.5rem;
+  background: rgba(186, 144, 104, 0.12);
+  border: 1px solid var(--border-warm);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.gift-email-label {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--cocoa);
+}
+
+.gift-email-row {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+}
+
+.gift-email-value {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--chocolate);
+  word-break: break-all;
 }
 
 .bank-details-list {
