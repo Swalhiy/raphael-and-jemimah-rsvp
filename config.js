@@ -14,7 +14,7 @@ window.EVENT_CONFIG = {
   rsvpDeadline: "",
 
   // Event date in ISO format (South Africa Standard Time, UTC+2) for the countdown & calendar file
-  eventDateISO: "2027-02-06T10:00:00+02:00",
+  eventDateISO: "2027-02-13T10:00:00+02:00",
 
   // Calendar event details (.ics download)
   calendarEvent: {
@@ -22,8 +22,8 @@ window.EVENT_CONFIG = {
     description:
       "Celebrating the love story of Raphael Chitambira & Jemimah Kandemiiri. Dress code: Chocolate, Mocha, Cocoa, or Camel (plain colours only — no prints or patterns). Venue address shared upon RSVP.",
     location: "Venue address shared upon RSVP",
-    // YYYYMMDD format for all-day event (6 February 2027)
-    startDate: "20270206",
-    endDate: "20270207",
+    // YYYYMMDD format for all-day event (13 February 2027)
+    startDate: "20270213",
+    endDate: "20270214",
   },
 };

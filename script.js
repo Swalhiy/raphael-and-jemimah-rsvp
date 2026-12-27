@@ -63,9 +63,9 @@
   }
 
   // -------------------------------------------------------------------------
-  // Live Countdown Timer (Saturday, 6 February 2027)
+  // Live Countdown Timer (Saturday, 13 February 2027)
   // -------------------------------------------------------------------------
-  const targetDate = new Date(config.eventDateISO || "2027-02-06T10:00:00+02:00");
+  const targetDate = new Date(config.eventDateISO || "2027-02-13T10:00:00+02:00");
   const daysEl = document.getElementById("cd-days");
   const hoursEl = document.getElementById("cd-hours");
   const minsEl = document.getElementById("cd-mins");
@@ -130,8 +130,8 @@
         ev.description ||
         "Lobola Day Celebration for Raphael Chitambira & Jemimah Kandemiiri.";
       const location = ev.location || "Venue address shared upon RSVP";
-      const startDate = ev.startDate || "20270206";
-      const endDate = ev.endDate || "20270207";
+      const startDate = ev.startDate || "20270213";
+      const endDate = ev.endDate || "20270214";
 
       const ics = [
         "BEGIN:VCALENDAR",
@@ -158,6 +158,42 @@
       URL.revokeObjectURL(url);
 
       showToast("Calendar invite downloaded");
+    });
+  }
+
+  // -------------------------------------------------------------------------
+  // Banking Details Copy Buttons
+  // -------------------------------------------------------------------------
+  document.querySelectorAll(".copy-mini-btn").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      const value = btn.dataset.copy || "";
+      const label = btn.dataset.label || "Detail";
+      try {
+        await navigator.clipboard.writeText(value);
+        showToast(`${label} copied: ${value}`);
+      } catch {
+        showToast(`${label}: ${value}`);
+      }
+    });
+  });
+
+  const copyAllBankBtn = document.getElementById("copyBankDetailsBtn");
+  if (copyAllBankBtn) {
+    copyAllBankBtn.addEventListener("click", async () => {
+      const detailsText = [
+        "Account Holder: Mr RT Chitambira",
+        "Account Number: 10013131561",
+        "Bank: INVESTEC BANK LIMITED",
+        "Branch Name: INVESTEC BANK GRAYSTON DRIVE",
+        "Branch Code: 580105",
+        "SWIFT/BIC Code: IVESZAJJXXX",
+      ].join("\n");
+      try {
+        await navigator.clipboard.writeText(detailsText);
+        showToast("All banking details copied to clipboard");
+      } catch {
+        showToast("Banking details ready to copy");
+      }
     });
   }
 

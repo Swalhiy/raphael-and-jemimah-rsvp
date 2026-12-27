@@ -1,6 +1,6 @@
 # Raphael & Jemimah — Lobola Day Celebration RSVP Website
 
-A responsive static RSVP website for **Raphael Chitambira & Jemimah Kandemiiri's Lobola Day Celebration** (Saturday, 6 February 2027).
+A responsive static RSVP website for **Raphael Chitambira & Jemimah Kandemiiri's Lobola Day Celebration** (Saturday, 13 February 2027).
 
 ## Quick Setup
 
