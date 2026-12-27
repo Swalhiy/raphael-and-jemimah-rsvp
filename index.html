@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Raphael &amp; Jemimah — Lobola Day Celebration</title>
+    <meta
+      name="description"
+      content="Raphael Chitambira &amp; Jemimah Kandemiiri invite you to celebrate their love story on Saturday, 6 February 2027. Kindly RSVP online."
+    />
+    <meta property="og:title" content="Raphael &amp; Jemimah — Lobola Day Celebration" />
+    <meta
+      property="og:description"
+      content="Saturday, 6 February 2027 • Kindly confirm your attendance online."
+    />
+    <meta property="og:image" content="assets/couple.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Subtle parchment texture overlay -->
+    <div class="paper-grain" aria-hidden="true"></div>
+
+    <!-- Sticky Navigation -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#top" class="monogram" aria-label="Raphael and Jemimah Home">
+          R <span>&amp;</span> J
+        </a>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#details">Details</a>
+          <a href="#palette">Dress Code</a>
+          <a href="#notes">Guest Notes</a>
+          <a href="#rsvp" class="nav-cta">RSVP</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content reveal">
+            <p class="eyebrow">You are warmly invited</p>
+            <h1 class="couple-names">
+              Raphael Chitambira
+              <span class="ampersand">&amp;</span>
+              Jemimah Kandemiiri
+            </h1>
+            <p class="invite-subtitle">invite you to celebrate their love story</p>
+
+            <div class="diamond-divider" aria-hidden="true">
+              <span class="line"></span>
+              <svg class="diamond-icon" viewBox="0 0 24 24" width="18" height="18" fill="none">
+                <path d="M12 2L22 12L12 22L2 12L12 2Z" stroke="currentColor" stroke-width="1.5" />
+                <path d="M12 6.5L17.5 12L12 17.5L6.5 12L12 6.5Z" fill="currentColor" />
+              </svg>
+              <span class="line"></span>
+            </div>
+
+            <div class="event-banner">
+              <span class="event-title">Lobola Day</span>
+              <span class="event-sub">Celebration</span>
+            </div>
+
+            <div class="diamond-divider compact" aria-hidden="true">
+              <span class="line"></span>
+              <svg class="diamond-icon" viewBox="0 0 24 24" width="14" height="14" fill="none">
+                <path d="M12 2L22 12L12 22L2 12L12 2Z" stroke="currentColor" stroke-width="1.5" />
+                <path d="M12 7L17 12L12 17L7 12L12 7Z" fill="currentColor" />
+              </svg>
+              <span class="line"></span>
+            </div>
+
+            <p class="event-date">Saturday, 6 February 2027</p>
+
+            <!-- Live Countdown -->
+            <div class="countdown" id="countdown" aria-label="Countdown to Lobola Day">
+              <div class="countdown-item">
+                <span class="countdown-value" id="cd-days">--</span>
+                <span class="countdown-label">Days</span>
+              </div>
+              <div class="countdown-sep" aria-hidden="true">·</div>
+              <div class="countdown-item">
+                <span class="countdown-value" id="cd-hours">--</span>
+                <span class="countdown-label">Hours</span>
+              </div>
+              <div class="countdown-sep" aria-hidden="true">·</div>
+              <div class="countdown-item">
+                <span class="countdown-value" id="cd-mins">--</span>
+                <span class="countdown-label">Mins</span>
+              </div>
+              <div class="countdown-sep" aria-hidden="true">·</div>
+              <div class="countdown-item">
+                <span class="countdown-value" id="cd-secs">--</span>
+                <span class="countdown-label">Secs</span>
+              </div>
+            </div>
+
+            <div class="hero-actions">
+              <a href="#rsvp" class="btn btn-primary">RSVP Now</a>
+              <button type="button" class="btn btn-outline" id="addToCalendarBtn">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" />
+                  <line x1="16" y1="2" x2="16" y2="6" />
+                  <line x1="8" y1="2" x2="8" y2="6" />
+                  <line x1="3" y1="10" x2="21" y2="10" />
+                </svg>
+                Add to Calendar
+              </button>
+            </div>
+          </div>
+
+          <!-- Couple Photo Frame -->
+          <div class="hero-media reveal">
+            <div class="photo-frame">
+              <div class="frame-accent" aria-hidden="true"></div>
+              <img
+                src="assets/couple.jpg"
+                alt="Raphael Chitambira and Jemimah Kandemiiri smiling together"
+                class="couple-photo"
+              />
+              <div class="photo-caption">
+                <span>Raphael &amp; Jemimah</span>
+                <span>06 · 02 · 2027</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Event Details Section -->
+      <section class="section details-section" id="details">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">The Celebration</p>
+            <h2 class="section-title">Event Details</h2>
+            <p class="section-lead">
+              We are overjoyed to gather our families and dearest friends to honour this special milestone together.
+            </p>
+          </div>
+
+          <div class="details-grid">
+            <article class="detail-card reveal">
+              <div class="detail-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <rect x="3" y="4" width="18" height="18" rx="2" />
+                  <line x1="16" y1="2" x2="16" y2="6" />
+                  <line x1="8" y1="2" x2="8" y2="6" />
+                  <line x1="3" y1="10" x2="21" y2="10" />
+                </svg>
+              </div>
+              <h3>Date</h3>
+              <p class="detail-main">Saturday, 6 February 2027</p>
+              <p class="detail-sub">Save the date and join us for a joyful day of celebration.</p>
+            </article>
+
+            <article class="detail-card reveal">
+              <div class="detail-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M12 21s-7-5.686-7-11a7 7 0 1 1 14 0c0 5.314-7 11-7 11Z" />
+                  <circle cx="12" cy="10" r="2.5" />
+                </svg>
+              </div>
+              <h3>Venue</h3>
+              <p class="detail-main">Shared Upon RSVP</p>
+              <p class="detail-sub">
+                Full venue address and arrival details will be shared with confirmed guests after submitting your RSVP.
+              </p>
+            </article>
+
+            <article class="detail-card reveal">
+              <div class="detail-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M9 11l3 3L22 4" />
+                  <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+                </svg>
+              </div>
+              <h3>RSVP</h3>
+              <p class="detail-main" id="rsvpDeadlineText">Kindly confirm at your earliest convenience</p>
+              <p class="detail-sub">
+                Please complete our online Google Form below so we can prepare a warm welcome for you.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Guest Colour Palette & Dress Code Section -->
+      <section class="section palette-section" id="palette">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">What to Wear</p>
+            <h2 class="section-title">Guest Colour Palette</h2>
+            <p class="section-lead">
+              We kindly ask our guests to dress in rich, warm earthy tones from our celebration palette. Tap any shade to copy its colour code when shopping for your outfit.
+            </p>
+          </div>
+
+          <div class="swatches-grid reveal" role="list">
+            <button
+              type="button"
+              class="swatch-card"
+              data-color="#3E2012"
+              data-name="Chocolate"
+              aria-label="Copy Chocolate hex code #3E2012"
+            >
+              <span class="swatch-circle" style="background-color: #3E2012;"></span>
+              <span class="swatch-name">Chocolate</span>
+              <span class="swatch-hex">#3E2012</span>
+            </button>
+
+            <button
+              type="button"
+              class="swatch-card"
+              data-color="#6E3F24"
+              data-name="Mocha"
+              aria-label="Copy Mocha hex code #6E3F24"
+            >
+              <span class="swatch-circle" style="background-color: #6E3F24;"></span>
+              <span class="swatch-name">Mocha</span>
+              <span class="swatch-hex">#6E3F24</span>
+            </button>
+
+            <button
+              type="button"
+              class="swatch-card"
+              data-color="#96694C"
+              data-name="Cocoa"
+              aria-label="Copy Cocoa hex code #96694C"
+            >
+              <span class="swatch-circle" style="background-color: #96694C;"></span>
+              <span class="swatch-name">Cocoa</span>
+              <span class="swatch-hex">#96694C</span>
+            </button>
+
+            <button
+              type="button"
+              class="swatch-card"
+              data-color="#BA9068"
+              data-name="Camel"
+              aria-label="Copy Camel hex code #BA9068"
+            >
+              <span class="swatch-circle" style="background-color: #BA9068;"></span>
+              <span class="swatch-name">Camel</span>
+              <span class="swatch-hex">#BA9068</span>
+            </button>
+          </div>
+
+          <div class="dress-code-banner reveal">
+            <div class="diamond-divider compact" aria-hidden="true">
+              <span class="line"></span>
+              <svg class="diamond-icon" viewBox="0 0 24 24" width="14" height="14" fill="none">
+                <path d="M12 2L22 12L12 22L2 12L12 2Z" stroke="currentColor" stroke-width="1.5" />
+                <path d="M12 7L17 12L12 17L7 12L12 7Z" fill="currentColor" />
+              </svg>
+              <span class="line"></span>
+            </div>
+            <p class="dress-code-rule">Plain Colours Only — No Prints or Patterns</p>
+            <p class="dress-code-note">
+              Solid fabrics in Chocolate, Mocha, Cocoa, or Camel will create a timeless, harmonious look for the day.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Guest Notes Section (Plus-Ones, Kids & Gifting) -->
+      <section class="section notes-section" id="notes">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">Good to Know</p>
+            <h2 class="section-title">Guest Notes</h2>
+          </div>
+
+          <div class="notes-grid">
+            <article class="note-card reveal">
+              <h3>Invitations &amp; Plus-Ones</h3>
+              <p>
+                Due to intimate venue capacity, this celebration is strictly by invitation. Kindly confirm your attendance—and any named guests included on your invitation—via the RSVP form below.
+              </p>
+            </article>
+
+            <article class="note-card reveal">
+              <h3>Children</h3>
+              <p>
+                We adore your little ones, and ask that you please indicate on the RSVP form if you have any family seating or dietary considerations so we can plan thoughtfully.
+              </p>
+            </article>
+
+            <article class="note-card reveal">
+              <h3>Gifts &amp; Blessings</h3>
+              <p>
+                Your presence, prayers, and warm wishes as we begin this new chapter together mean the world to us. Should you wish to honour us with a gift, your thoughtful gesture will be deeply appreciated.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- RSVP Section with Embedded Google Form + Fallback Button -->
+      <section class="section rsvp-section" id="rsvp">
+        <div class="container">
+          <div class="rsvp-shell reveal">
+            <div class="rsvp-header">
+              <p class="section-kicker light">Kindly Respond</p>
+              <h2 class="section-title light">Confirm Your Attendance</h2>
+              <p class="rsvp-lead">
+                Please fill in the form below to let us know you will be celebrating with Raphael &amp; Jemimah. The venue address will be shared once your RSVP is received.
+              </p>
+              <div class="rsvp-top-action">
+                <a
+                  href="#"
+                  id="rsvpDirectLink"
+                  class="btn btn-gold"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Open RSVP Form in New Tab
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Embedded Google Form Container -->
+            <div class="form-embed-wrap" id="formEmbedWrap">
+              <iframe
+                id="googleFormIframe"
+                class="google-form-iframe"
+                title="Raphael and Jemimah Lobola Day RSVP Google Form"
+                loading="lazy"
+                hidden
+              >
+                Loading RSVP form…
+              </iframe>
+
+              <!-- Helpful placeholder shown until googleFormUrl is set in config.js -->
+              <div class="form-placeholder" id="formPlaceholder">
+                <div class="placeholder-badge">Google Form Ready</div>
+                <h3>Connect Your Google Form</h3>
+                <p>
+                  Open <code>config.js</code> and paste your Google Form link into
+                  <code>googleFormUrl</code>. Your live RSVP form will automatically appear right here—and the
+                  <strong>Open RSVP Form in New Tab</strong> button above will redirect guests directly to it.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-monogram">R <span>&amp;</span> J</div>
+        <p class="footer-names">Raphael Chitambira &amp; Jemimah Kandemiiri</p>
+        <p class="footer-date">Lobola Day Celebration · Saturday, 6 February 2027</p>
+      </div>
+    </footer>
+
+    <!-- Toast notification for colour swatch copy & calendar download -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
