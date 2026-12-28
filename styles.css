@@ -518,6 +518,24 @@ a {
   color: var(--ink-muted);
 }
 
+.detail-map-link {
+  display: inline-block;
+  margin-top: 0.85rem;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--mocha);
+  border-bottom: 1px solid var(--cocoa);
+  padding-bottom: 0.15rem;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.detail-map-link:hover {
+  color: var(--espresso);
+  border-color: var(--espresso);
+}
+
 /* Colour Palette Section */
 .swatches-grid {
   display: grid;

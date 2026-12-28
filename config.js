@@ -20,8 +20,8 @@ window.EVENT_CONFIG = {
   calendarEvent: {
     title: "Raphael & Jemimah — Lobola Day Celebration",
     description:
-      "Celebrating the love story of Raphael Chitambira & Jemimah Kandemiiri. Dress code: Chocolate, Mocha, Cocoa, or Camel (plain colours only — no prints or patterns). Venue address shared upon RSVP.",
-    location: "Venue address shared upon RSVP",
+      "Celebrating the love story of Raphael Chitambira & Jemimah Kandemiiri. Venue: 77 Rennie Road, Benoni North AH. Dress code: Chocolate, Mocha, Cocoa, or Camel (plain colours only — no prints or patterns).",
+    location: "77 Rennie Road, Benoni North AH",
     // YYYYMMDD format for all-day event (13 February 2027)
     startDate: "20270213",
     endDate: "20270214",

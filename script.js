@@ -129,7 +129,7 @@
       const description =
         ev.description ||
         "Lobola Day Celebration for Raphael Chitambira & Jemimah Kandemiiri.";
-      const location = ev.location || "Venue address shared upon RSVP";
+      const location = ev.location || "77 Rennie Road, Benoni North AH";
       const startDate = ev.startDate || "20270213";
       const endDate = ev.endDate || "20270214";
 
