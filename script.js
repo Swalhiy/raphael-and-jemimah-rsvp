@@ -63,9 +63,9 @@
   }
 
   // -------------------------------------------------------------------------
-  // Live Countdown Timer (Saturday, 13 February 2027)
+  // Live Countdown Timer (Saturday, 13 February 2027 at 12:00 PM SAST)
   // -------------------------------------------------------------------------
-  const targetDate = new Date(config.eventDateISO || "2027-02-13T10:00:00+02:00");
+  const targetDate = new Date(config.eventDateISO || "2027-02-13T12:00:00+02:00");
   const daysEl = document.getElementById("cd-days");
   const hoursEl = document.getElementById("cd-hours");
   const minsEl = document.getElementById("cd-mins");
@@ -130,16 +130,16 @@
         ev.description ||
         "Lobola Day Celebration for Raphael Chitambira & Jemimah Kandemiiri.";
       const location = ev.location || "77 Rennie Road, Benoni North AH";
-      const startDate = ev.startDate || "20270213";
-      const endDate = ev.endDate || "20270214";
+      const startDT = ev.startDateTimeUTC || "20270213T100000Z";
+      const endDT = ev.endDateTimeUTC || "20270213T170000Z";
 
       const ics = [
         "BEGIN:VCALENDAR",
         "VERSION:2.0",
         "PRODID:-//RaphaelAndJemimah//LobolaDay//EN",
         "BEGIN:VEVENT",
-        `DTSTART;VALUE=DATE:${startDate}`,
-        `DTEND;VALUE=DATE:${endDate}`,
+        `DTSTART:${startDT}`,
+        `DTEND:${endDT}`,
         `SUMMARY:${title}`,
         `DESCRIPTION:${description}`,
         `LOCATION:${location}`,

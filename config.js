@@ -13,17 +13,17 @@ window.EVENT_CONFIG = {
   // Leave blank ("") to show "Kindly confirm at your earliest convenience".
   rsvpDeadline: "",
 
-  // Event date in ISO format (South Africa Standard Time, UTC+2) for the countdown & calendar file
-  eventDateISO: "2027-02-13T10:00:00+02:00",
+  // Event date & start time in ISO format (South Africa Standard Time, UTC+2) for the countdown & calendar file
+  eventDateISO: "2027-02-13T12:00:00+02:00",
 
   // Calendar event details (.ics download)
   calendarEvent: {
     title: "Raphael & Jemimah — Lobola Day Celebration",
     description:
-      "Celebrating the love story of Raphael Chitambira & Jemimah Kandemiiri. Venue: 77 Rennie Road, Benoni North AH. Dress code: Chocolate, Mocha, Cocoa, or Camel (plain colours only — no prints or patterns).",
+      "Celebrating the love story of Raphael Chitambira & Jemimah Kandemiiri. Starts at 12:00 PM. Venue: 77 Rennie Road, Benoni North AH. Dress code: Smart casual or traditional, in line with the Chocolate, Mocha, Cocoa, or Camel colour theme.",
     location: "77 Rennie Road, Benoni North AH",
-    // YYYYMMDD format for all-day event (13 February 2027)
-    startDate: "20270213",
-    endDate: "20270214",
+    // UTC timestamps for 12:00 PM – 7:00 PM SAST (UTC+2) on 13 February 2027
+    startDateTimeUTC: "20270213T100000Z",
+    endDateTimeUTC: "20270213T170000Z",
   },
 };
